@@ -1,0 +1,88 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8" />
+
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Encrypted Chat — Muhamed Nizamudheen</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Encrypted Chat Application</h1>
+
+    <p class="subtitle">Demo by <strong>Muhamed Nizamudheen</strong></p>
+
+  </header>
+
+  <main>
+
+    <section class="settings">
+
+      <label>
+
+        Shared passphrase (both parties must use same):
+
+        <input id="passphrase" type="password" placeholder="Enter shared passphrase" />
+
+      </label>
+
+      <button id="clearLocal">Clear Local Messages</button>
+
+    </section>
+
+    <section class="chat-panel">
+
+      <div class="chat-header">
+
+        <input id="senderName" type="text" placeholder="Your display name" value="Muhamed" />
+
+        <input id="recipientName" type="text" placeholder="Recipient (just a label)" value="Friend" />
+
+      </div>
+
+      <div id="messages" class="messages" aria-live="polite"></div>
+
+      <div class="composer">
+
+        <textarea id="messageText" rows="3" placeholder="Type a message..."></textarea>
+
+        <div class="composer-actions">
+
+          <button id="sendBtn">Send (Encrypt & Store)</button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <p>Contact: <a id="emailLink" href="mailto: hameethhameeth81@gmail.com">hameethhameeth81@gmail.com</a> •
+
+      
+      GitHub: <a id="githubLink" href="https://github.com/hameethhameeth81-source">https://github.com/hameethhameeth81-source</a>
+
+    </p>
+
+    <small>Replace the email & GitHub links in the footer with your real addresses.</small>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
